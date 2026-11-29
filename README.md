@@ -8,7 +8,7 @@
 
 - 👯 I'm looking to collaborate on **Open-source projects, DevOps automation, web development, and software development projects.**
 
-- 🤝 I'm looking for help with **learning Terraform **
+- 🤝 I'm looking for help with learning Terraform 
 
 - 📫 How to reach me **darapanenihari29@gmail.com**
 
